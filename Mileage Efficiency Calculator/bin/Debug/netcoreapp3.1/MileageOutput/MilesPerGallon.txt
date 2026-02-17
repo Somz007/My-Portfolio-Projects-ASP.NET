@@ -1,0 +1,28 @@
+Thursday, 28 April 2022 10:37:08
+Mileage Per Gallon: 2.04 Mileage: 55 Fuel Used: 27
+Thursday, 28 April 2022 11:01:07
+Mileage Per Gallon: 21.35 Mileage: 555 Fuel Used: 26
+Tuesday, 03 May 2022 10:08:02
+Mileage Per Gallon: 9.09 Mileage: 250 Fuel Used: 27.5
+Tuesday, 03 May 2022 10:23:45
+Mileage Per Gallon: 9.09 Mileage: 250 Fuel Used: 27.5
+Friday, 06 May 2022 10:57:29
+Mileage Per Gallon: 9.09 Mileage: 250 Fuel Used: 27.5
+Friday, 06 May 2022 10:57:39
+Mileage Per Gallon: 9.09 Mileage: 250 Fuel Used: 27.5
+Friday, 06 May 2022 10:57:40
+Mileage Per Gallon: 9.09 Mileage: 250 Fuel Used: 27.5
+Friday, 06 May 2022 11:00:32
+Mileage Per Gallon: NaN Mileage: 0 Fuel Used: 0
+Friday, 06 May 2022 11:04:51
+Mileage Per Gallon: NaN Mileage: 0 Fuel Used: 0
+Friday, 06 May 2022 11:05:12
+Mileage Per Gallon: 8.96 Mileage: 250 Fuel Used: 27.9
+Friday, 06 May 2022 11:25:33
+Mileage Per Gallon: NaN Mileage: 0 Fuel Used: 0
+Friday, 06 May 2022 11:26:11
+Mileage Per Gallon: 9.47 Mileage: 450 Fuel Used: 47.5
+Friday, 06 May 2022 11:34:44
+Mileage Per Gallon: NaN Mileage: 0 Fuel Used: 0
+Friday, 06 May 2022 11:35:01
+Mileage Per Gallon: 9.03 Mileage: 500 Fuel Used: 55.4

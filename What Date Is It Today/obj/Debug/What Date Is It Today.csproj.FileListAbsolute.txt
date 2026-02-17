@@ -1,0 +1,6 @@
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\What Date Is It Today\bin\Debug\What Date Is It Today.exe.config
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\What Date Is It Today\bin\Debug\What Date Is It Today.exe
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\What Date Is It Today\bin\Debug\What Date Is It Today.pdb
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\What Date Is It Today\obj\Debug\What Date Is It Today.csproj.CoreCompileInputs.cache
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\What Date Is It Today\obj\Debug\What Date Is It Today.exe
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\What Date Is It Today\obj\Debug\What Date Is It Today.pdb

@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.32126.315
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "Convert Feet to Meters", "Convert Feet to Meters.csproj", "{7824B855-92E6-49B6-86B1-0C5E370E81AE}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{7824B855-92E6-49B6-86B1-0C5E370E81AE}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{7824B855-92E6-49B6-86B1-0C5E370E81AE}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{7824B855-92E6-49B6-86B1-0C5E370E81AE}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{7824B855-92E6-49B6-86B1-0C5E370E81AE}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {8A3170A5-0283-404F-9937-A5C676DA00CB}
+	EndGlobalSection
+EndGlobal

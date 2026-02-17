@@ -1,0 +1,6 @@
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Working with Logical Values\bin\Debug\Working with Logical Values.exe.config
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Working with Logical Values\bin\Debug\Working with Logical Values.exe
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Working with Logical Values\bin\Debug\Working with Logical Values.pdb
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Working with Logical Values\obj\Debug\Working with Logical Values.csproj.CoreCompileInputs.cache
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Working with Logical Values\obj\Debug\Working with Logical Values.exe
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Working with Logical Values\obj\Debug\Working with Logical Values.pdb

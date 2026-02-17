@@ -1,0 +1,6 @@
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Joining Text\bin\Debug\Joining Text.exe.config
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Joining Text\bin\Debug\Joining Text.exe
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Joining Text\bin\Debug\Joining Text.pdb
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Joining Text\obj\Debug\Joining Text.csproj.CoreCompileInputs.cache
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Joining Text\obj\Debug\Joining Text.exe
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Joining Text\obj\Debug\Joining Text.pdb

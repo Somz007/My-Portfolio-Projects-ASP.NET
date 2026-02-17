@@ -1,0 +1,25 @@
+﻿
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 16
+VisualStudioVersion = 16.0.32228.343
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "PlantWeb", "PlantWeb.csproj", "{464F1E5B-E4FC-4F29-9ED2-9A2EF9C45F7E}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{464F1E5B-E4FC-4F29-9ED2-9A2EF9C45F7E}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{464F1E5B-E4FC-4F29-9ED2-9A2EF9C45F7E}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{464F1E5B-E4FC-4F29-9ED2-9A2EF9C45F7E}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{464F1E5B-E4FC-4F29-9ED2-9A2EF9C45F7E}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(SolutionProperties) = preSolution
+		HideSolutionNode = FALSE
+	EndGlobalSection
+	GlobalSection(ExtensibilityGlobals) = postSolution
+		SolutionGuid = {55D43084-4F4D-4C48-AD12-259384C7D8C5}
+	EndGlobalSection
+EndGlobal

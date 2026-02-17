@@ -1,0 +1,15 @@
+C:\Users\Semeshan\Desktop\ChatApp\obj\Debug\netcoreapp3.1\ChatApp.Form1.resources
+C:\Users\Semeshan\Desktop\ChatApp\obj\Debug\netcoreapp3.1\ChatApp.csproj.GenerateResource.cache
+C:\Users\Semeshan\Desktop\ChatApp\obj\Debug\netcoreapp3.1\ChatApp.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Semeshan\Desktop\ChatApp\obj\Debug\netcoreapp3.1\ChatApp.AssemblyInfoInputs.cache
+C:\Users\Semeshan\Desktop\ChatApp\obj\Debug\netcoreapp3.1\ChatApp.AssemblyInfo.cs
+C:\Users\Semeshan\Desktop\ChatApp\obj\Debug\netcoreapp3.1\ChatApp.csproj.CoreCompileInputs.cache
+C:\Users\Semeshan\Desktop\ChatApp\bin\Debug\netcoreapp3.1\ChatApp.exe
+C:\Users\Semeshan\Desktop\ChatApp\bin\Debug\netcoreapp3.1\ChatApp.deps.json
+C:\Users\Semeshan\Desktop\ChatApp\bin\Debug\netcoreapp3.1\ChatApp.runtimeconfig.json
+C:\Users\Semeshan\Desktop\ChatApp\bin\Debug\netcoreapp3.1\ChatApp.runtimeconfig.dev.json
+C:\Users\Semeshan\Desktop\ChatApp\bin\Debug\netcoreapp3.1\ChatApp.dll
+C:\Users\Semeshan\Desktop\ChatApp\bin\Debug\netcoreapp3.1\ChatApp.pdb
+C:\Users\Semeshan\Desktop\ChatApp\obj\Debug\netcoreapp3.1\ChatApp.dll
+C:\Users\Semeshan\Desktop\ChatApp\obj\Debug\netcoreapp3.1\ChatApp.pdb
+C:\Users\Semeshan\Desktop\ChatApp\obj\Debug\netcoreapp3.1\ChatApp.genruntimeconfig.cache

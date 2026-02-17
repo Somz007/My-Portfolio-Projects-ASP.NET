@@ -1,0 +1,6 @@
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Working with Decimal Numbers\bin\Debug\Working with Decimal Numbers.exe.config
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Working with Decimal Numbers\bin\Debug\Working with Decimal Numbers.exe
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Working with Decimal Numbers\bin\Debug\Working with Decimal Numbers.pdb
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Working with Decimal Numbers\obj\Debug\Working with Decimal Numbers.csproj.CoreCompileInputs.cache
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Working with Decimal Numbers\obj\Debug\Working with Decimal Numbers.exe
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Working with Decimal Numbers\obj\Debug\Working with Decimal Numbers.pdb

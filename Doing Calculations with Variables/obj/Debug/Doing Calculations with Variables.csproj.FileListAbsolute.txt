@@ -1,0 +1,6 @@
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Doing Calculations with Variables\bin\Debug\Doing Calculations with Variables.exe.config
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Doing Calculations with Variables\bin\Debug\Doing Calculations with Variables.exe
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Doing Calculations with Variables\bin\Debug\Doing Calculations with Variables.pdb
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Doing Calculations with Variables\obj\Debug\Doing Calculations with Variables.csproj.CoreCompileInputs.cache
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Doing Calculations with Variables\obj\Debug\Doing Calculations with Variables.exe
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Doing Calculations with Variables\obj\Debug\Doing Calculations with Variables.pdb

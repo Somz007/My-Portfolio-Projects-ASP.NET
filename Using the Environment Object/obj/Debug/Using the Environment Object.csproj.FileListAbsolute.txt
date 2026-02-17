@@ -1,0 +1,6 @@
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Using the Environment Object\bin\Debug\Using the Environment Object.exe.config
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Using the Environment Object\bin\Debug\Using the Environment Object.exe
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Using the Environment Object\bin\Debug\Using the Environment Object.pdb
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Using the Environment Object\obj\Debug\Using the Environment Object.csproj.CoreCompileInputs.cache
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Using the Environment Object\obj\Debug\Using the Environment Object.exe
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Using the Environment Object\obj\Debug\Using the Environment Object.pdb

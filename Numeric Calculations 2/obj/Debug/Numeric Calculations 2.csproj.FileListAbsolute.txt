@@ -1,0 +1,6 @@
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Numeric Calculations 2\bin\Debug\Numeric Calculations 2.exe.config
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Numeric Calculations 2\bin\Debug\Numeric Calculations 2.exe
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Numeric Calculations 2\bin\Debug\Numeric Calculations 2.pdb
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Numeric Calculations 2\obj\Debug\Numeric Calculations 2.csproj.CoreCompileInputs.cache
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Numeric Calculations 2\obj\Debug\Numeric Calculations 2.exe
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Numeric Calculations 2\obj\Debug\Numeric Calculations 2.pdb

@@ -1,0 +1,98 @@
+﻿<Window x:Class="CoffeeShop.MainWindow"
+    xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        mc:Ignorable="d"
+        Title="COFFEE SHOP" Height="450" Width="834">
+    <Grid>
+        <TabControl>
+            <TabItem Header="MANAGEMENT"  FontWeight="Bold">
+                <Grid Background="#FFE6E6E6">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="146*"/>
+                        <ColumnDefinition Width="17*"/>
+                        <ColumnDefinition Width="10*"/>
+                        <ColumnDefinition Width="6*"/>
+                        <ColumnDefinition Width="649*"/>
+                    </Grid.ColumnDefinitions>
+                    <Button Content="" HorizontalAlignment="Center" Height="257" Margin="0,104,0,0" VerticalAlignment="Top" Width="108" Click="SaveToTxt">
+                        <Button.Background>
+                            <ImageBrush ImageSource="/save to file 12.png"/>
+                        </Button.Background>
+                    </Button>
+                    <Button Content="" HorizontalAlignment="Left" Height="257" Margin="1,104,0,0" VerticalAlignment="Top" Width="107" Click="print" Grid.ColumnSpan="4" Grid.Column="1">
+                        <Button.Background>
+                            <ImageBrush ImageSource="/print12.png"/>
+                        </Button.Background>
+                    </Button>
+                    <Button Content="" HorizontalAlignment="Left" Height="257" Margin="98,104,0,0" VerticalAlignment="Top" Width="113" Grid.Column="4" Click="DisplayInfos" >
+                        <Button.Background>
+                            <ImageBrush ImageSource="/Viewdata12.png"/>
+                        </Button.Background>
+                    </Button>
+                    <Label Content="b1" HorizontalAlignment="Left" Height="25" Margin="62,67,0,0" VerticalAlignment="Top" Width="28" Name="b1" RenderTransformOrigin="0.47,0.219" Background="{x:Null}" Foreground="Red" FontWeight="Bold"/>
+                    <Label Content="b2" HorizontalAlignment="Left" Height="25" Margin="12,70,0,0" VerticalAlignment="Top" Width="26" x:Name="b2" RenderTransformOrigin="-0.732,0.455" Background="{x:Null}" FontWeight="Bold" Foreground="#FFFF0202" Grid.Column="4"/>
+                    <Label Content="b3" HorizontalAlignment="Left" Height="25" Margin="144,67,0,0" VerticalAlignment="Top" Width="26" x:Name="b3" RenderTransformOrigin="0.47,0.219" Background="{x:Null}" FontWeight="Bold" Foreground="Red" Grid.Column="4"/>
+                    <Label Content="COFFEE SHOP SYSTEM" HorizontalAlignment="Left" Height="42" Margin="116,20,0,0" VerticalAlignment="Top" Width="248" FontWeight="Bold" FontSize="22" Grid.Column="4"/>
+                    <RadioButton Content="Daily" HorizontalAlignment="Left" Margin="392,110,0,0" VerticalAlignment="Top" FontWeight="Bold" Grid.Column="4" Name="daily"/>
+                    <RadioButton Content="Monthly" HorizontalAlignment="Left" Margin="470,110,0,0" VerticalAlignment="Top" FontWeight="Bold" Grid.Column="4" x:Name="monthly"/>
+                    <RadioButton Content="Yearly" HorizontalAlignment="Left" Margin="566,110,0,0" VerticalAlignment="Top" RenderTransformOrigin="0.373,-0.547" FontWeight="Bold" Grid.Column="4" x:Name="yearly"/>
+                    <Label Content="Sale" HorizontalAlignment="Left" Margin="229,107,0,0" VerticalAlignment="Top" FontWeight="Bold" Grid.Column="4" RenderTransformOrigin="-0.403,0.485"/>
+                    <DatePicker HorizontalAlignment="Left" Margin="392,138,0,0" VerticalAlignment="Top" Width="227" Grid.Column="4" Name="Caldates"/>
+                    <Label Content="Summary:" HorizontalAlignment="Left" Margin="228,168,0,0" VerticalAlignment="Top" FontWeight="Bold" Grid.Column="4" RenderTransformOrigin="0.151,0.62"/>
+                    <TextBox HorizontalAlignment="Left" Margin="242,216,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="401" Height="179" Background="#FFD2D2D2" BorderBrush="#FFD2D2D2" Grid.Column="4" Name="table" />
+
+                    <TextBox x:FieldModifier="private" x:Name="myDateTime" Loaded="Window_Loaded" Background="#FFD2D2D2" Grid.Column="4" Margin="242,199,0,164" BorderBrush="#FFD2D2D2" HorizontalAlignment="Left" Width="401"/>
+
+                </Grid>
+            </TabItem>
+            <TabItem Header="ORDER"  FontWeight="Bold" HorizontalAlignment="Right" Width="100">
+                <Grid Background="#FFE5E5E5">
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="7*"/>
+                        <ColumnDefinition Width="7*"/>
+                        <ColumnDefinition Width="262*"/>
+                    </Grid.ColumnDefinitions>
+                    <Label Content="COFFEE SHOP SYSTEM" HorizontalAlignment="Left" Margin="252,29,0,0" VerticalAlignment="Top" FontWeight="Bold" FontSize="22" Width="240" Grid.Column="2"/>
+                    <Label Content="Type of Coffee:" HorizontalAlignment="Left" Margin="3,114,0,0" VerticalAlignment="Top" Grid.ColumnSpan="2" Grid.Column="1"/>
+                    <ComboBox HorizontalAlignment="Left" Margin="97,116,0,0" VerticalAlignment="Top" Width="237" SelectedIndex="0" Grid.Column="2" x:Name="combo1" >
+                        <ComboBoxItem Content="Select"/>
+                        <ComboBoxItem Content="Late"/>
+                        <ComboBoxItem Content="Cappuccino"/>
+                        <ComboBoxItem Content="Americano"/>
+                        <ComboBoxItem Content="Espresso"/>
+                        <ComboBoxItem Content="Macchiato"/>
+                    </ComboBox>
+                    <Rectangle HorizontalAlignment="Left" Height="176" Margin="97,154,0,0" Stroke="White" VerticalAlignment="Top" Width="237" Grid.Column="2">
+                        <Rectangle.Fill>
+                            <ImageBrush ImageSource="/48-485680_coffee-logo-logo-elements-logo-objects-coffee-logo.png" />
+                        </Rectangle.Fill>
+                    </Rectangle>
+                    <Button Content="Add to order" HorizontalAlignment="Left" Margin="97,358,0,0" VerticalAlignment="Top" Width="119" Grid.Column="2" Click="TotalOrderSummary"/>
+                    <Button Content="Print" HorizontalAlignment="Left" Margin="221,358,0,0" VerticalAlignment="Top" Width="113" Grid.Column="2" Click="addbtn"/>
+                    <Label Content="Size:" HorizontalAlignment="Left" Margin="381,112,0,0" VerticalAlignment="Top" Grid.Column="2"/>
+                    <RadioButton Content="Small&#xD;&#xA;" HorizontalAlignment="Left" Margin="453,120,0,0" VerticalAlignment="Top" Grid.Column="2" Name="small"/>
+                    <RadioButton Content="Medium" HorizontalAlignment="Left" Margin="547,120,0,0" VerticalAlignment="Top" Grid.Column="2" Name="medium"/>
+                    <RadioButton Content="Large" HorizontalAlignment="Left" Margin="670,120,0,0" VerticalAlignment="Top" Grid.Column="2" Name="large"/>
+                    <CheckBox Content="Sugar" HorizontalAlignment="Left" Margin="453,171,0,0" VerticalAlignment="Top" Grid.Column="2"/>
+                    <CheckBox Content="Cream" HorizontalAlignment="Left" Margin="547,171,0,0" VerticalAlignment="Top" Grid.Column="2"/>
+                    <ComboBox HorizontalAlignment="Left" Margin="635,171,0,0" VerticalAlignment="Top" Width="120" SelectedIndex="0" Height="23" Grid.Column="2" Name="combo2">
+                        <ComboBoxItem Content="Select Qtity"/>
+                        <ComboBoxItem Content="1"/>
+                        <ComboBoxItem Content="2"/>
+                        <ComboBoxItem Content="3"/>
+                        <ComboBoxItem Content="4"/>
+                        <ComboBoxItem Content="5"/>
+                    </ComboBox>
+                    <Label Content="Order Summar" HorizontalAlignment="Left" Margin="385,195,0,0" VerticalAlignment="Top" Grid.Column="2"/>
+                    <TextBox HorizontalAlignment="Left" Margin="392,275,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="364" Height="104" Background="#FFD2CBCB" Grid.Column="2" Name="textbox1" />
+                    <TextBox x:FieldModifier="private" x:Name="myDateTimeTest" Loaded="Window" Background="#FFD2CBCB" Margin="392,229,0,128" BorderBrush="#FFD2CBCB" Grid.Column="2" HorizontalAlignment="Left" Width="362"/>
+                    <TextBox Grid.Column="2" HorizontalAlignment="Left" Margin="392,252,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="364" Height="24" RenderTransformOrigin="0.474,0.551" Background="#FFD2CBCB" BorderBrush="#FFD2CBCB" Name="sale" Loaded="load"/>
+                    <TextBox Grid.Column="2" HorizontalAlignment="Left" Margin="392,249,0,0" TextWrapping="Wrap" VerticalAlignment="Top" Width="364" Name="heading" Loaded="load" Height="27" Background="#FFD2CBCB" BorderBrush="#FFD2CBCB"/>
+                </Grid>
+            </TabItem>
+        </TabControl>
+
+    </Grid>
+</Window>

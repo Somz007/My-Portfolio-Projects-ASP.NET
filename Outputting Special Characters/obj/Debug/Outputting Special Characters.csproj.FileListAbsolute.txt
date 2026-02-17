@@ -1,0 +1,6 @@
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Outputting Special Characters\bin\Debug\Outputting Special Characters.exe.config
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Outputting Special Characters\bin\Debug\Outputting Special Characters.exe
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Outputting Special Characters\bin\Debug\Outputting Special Characters.pdb
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Outputting Special Characters\obj\Debug\Outputting Special Characters.csproj.CoreCompileInputs.cache
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Outputting Special Characters\obj\Debug\Outputting Special Characters.exe
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Outputting Special Characters\obj\Debug\Outputting Special Characters.pdb

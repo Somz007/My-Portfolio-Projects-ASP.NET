@@ -1,0 +1,16 @@
+C:\Users\Semeshan\Desktop\CTU\PRG521\FA\FA3\PRG521_FA3_10242\obj\Debug\netcoreapp3.1\PRG521_FA3_10242.csproj.AssemblyReference.cache
+C:\Users\Semeshan\Desktop\CTU\PRG521\FA\FA3\PRG521_FA3_10242\obj\Debug\netcoreapp3.1\PRG521_FA3_10242.Form1.resources
+C:\Users\Semeshan\Desktop\CTU\PRG521\FA\FA3\PRG521_FA3_10242\obj\Debug\netcoreapp3.1\PRG521_FA3_10242.csproj.GenerateResource.cache
+C:\Users\Semeshan\Desktop\CTU\PRG521\FA\FA3\PRG521_FA3_10242\obj\Debug\netcoreapp3.1\PRG521_FA3_10242.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Semeshan\Desktop\CTU\PRG521\FA\FA3\PRG521_FA3_10242\obj\Debug\netcoreapp3.1\PRG521_FA3_10242.AssemblyInfoInputs.cache
+C:\Users\Semeshan\Desktop\CTU\PRG521\FA\FA3\PRG521_FA3_10242\obj\Debug\netcoreapp3.1\PRG521_FA3_10242.AssemblyInfo.cs
+C:\Users\Semeshan\Desktop\CTU\PRG521\FA\FA3\PRG521_FA3_10242\obj\Debug\netcoreapp3.1\PRG521_FA3_10242.csproj.CoreCompileInputs.cache
+C:\Users\Semeshan\Desktop\CTU\PRG521\FA\FA3\PRG521_FA3_10242\bin\Debug\netcoreapp3.1\PRG521_FA3_10242.exe
+C:\Users\Semeshan\Desktop\CTU\PRG521\FA\FA3\PRG521_FA3_10242\bin\Debug\netcoreapp3.1\PRG521_FA3_10242.deps.json
+C:\Users\Semeshan\Desktop\CTU\PRG521\FA\FA3\PRG521_FA3_10242\bin\Debug\netcoreapp3.1\PRG521_FA3_10242.runtimeconfig.json
+C:\Users\Semeshan\Desktop\CTU\PRG521\FA\FA3\PRG521_FA3_10242\bin\Debug\netcoreapp3.1\PRG521_FA3_10242.runtimeconfig.dev.json
+C:\Users\Semeshan\Desktop\CTU\PRG521\FA\FA3\PRG521_FA3_10242\bin\Debug\netcoreapp3.1\PRG521_FA3_10242.dll
+C:\Users\Semeshan\Desktop\CTU\PRG521\FA\FA3\PRG521_FA3_10242\bin\Debug\netcoreapp3.1\PRG521_FA3_10242.pdb
+C:\Users\Semeshan\Desktop\CTU\PRG521\FA\FA3\PRG521_FA3_10242\obj\Debug\netcoreapp3.1\PRG521_FA3_10242.dll
+C:\Users\Semeshan\Desktop\CTU\PRG521\FA\FA3\PRG521_FA3_10242\obj\Debug\netcoreapp3.1\PRG521_FA3_10242.pdb
+C:\Users\Semeshan\Desktop\CTU\PRG521\FA\FA3\PRG521_FA3_10242\obj\Debug\netcoreapp3.1\PRG521_FA3_10242.genruntimeconfig.cache

@@ -1,0 +1,14 @@
+C:\Users\Semeshan\Desktop\Grade Score\bin\Debug\netcoreapp3.1\Grade Score.exe
+C:\Users\Semeshan\Desktop\Grade Score\bin\Debug\netcoreapp3.1\Grade Score.deps.json
+C:\Users\Semeshan\Desktop\Grade Score\bin\Debug\netcoreapp3.1\Grade Score.runtimeconfig.json
+C:\Users\Semeshan\Desktop\Grade Score\bin\Debug\netcoreapp3.1\Grade Score.runtimeconfig.dev.json
+C:\Users\Semeshan\Desktop\Grade Score\bin\Debug\netcoreapp3.1\Grade Score.dll
+C:\Users\Semeshan\Desktop\Grade Score\bin\Debug\netcoreapp3.1\Grade Score.pdb
+C:\Users\Semeshan\Desktop\Grade Score\obj\Debug\netcoreapp3.1\Grade Score.csproj.AssemblyReference.cache
+C:\Users\Semeshan\Desktop\Grade Score\obj\Debug\netcoreapp3.1\Grade Score.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Semeshan\Desktop\Grade Score\obj\Debug\netcoreapp3.1\Grade Score.AssemblyInfoInputs.cache
+C:\Users\Semeshan\Desktop\Grade Score\obj\Debug\netcoreapp3.1\Grade Score.AssemblyInfo.cs
+C:\Users\Semeshan\Desktop\Grade Score\obj\Debug\netcoreapp3.1\Grade Score.csproj.CoreCompileInputs.cache
+C:\Users\Semeshan\Desktop\Grade Score\obj\Debug\netcoreapp3.1\Grade Score.dll
+C:\Users\Semeshan\Desktop\Grade Score\obj\Debug\netcoreapp3.1\Grade Score.pdb
+C:\Users\Semeshan\Desktop\Grade Score\obj\Debug\netcoreapp3.1\Grade Score.genruntimeconfig.cache

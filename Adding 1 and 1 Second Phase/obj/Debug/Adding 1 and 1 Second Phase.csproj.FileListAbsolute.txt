@@ -1,0 +1,7 @@
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Adding 1 and 1 Second Phase\bin\Debug\Adding 1 and 1 Second Phase.exe.config
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Adding 1 and 1 Second Phase\bin\Debug\Adding 1 and 1 Second Phase.exe
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Adding 1 and 1 Second Phase\bin\Debug\Adding 1 and 1 Second Phase.pdb
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Adding 1 and 1 Second Phase\obj\Debug\Adding 1 and 1 Second Phase.csproj.AssemblyReference.cache
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Adding 1 and 1 Second Phase\obj\Debug\Adding 1 and 1 Second Phase.csproj.CoreCompileInputs.cache
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Adding 1 and 1 Second Phase\obj\Debug\Adding 1 and 1 Second Phase.exe
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Adding 1 and 1 Second Phase\obj\Debug\Adding 1 and 1 Second Phase.pdb

@@ -1,0 +1,6 @@
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Assembling a Grand Combination\bin\Debug\Assembling a Grand Combination.exe.config
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Assembling a Grand Combination\bin\Debug\Assembling a Grand Combination.exe
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Assembling a Grand Combination\bin\Debug\Assembling a Grand Combination.pdb
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Assembling a Grand Combination\obj\Debug\Assembling a Grand Combination.csproj.CoreCompileInputs.cache
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Assembling a Grand Combination\obj\Debug\Assembling a Grand Combination.exe
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Assembling a Grand Combination\obj\Debug\Assembling a Grand Combination.pdb

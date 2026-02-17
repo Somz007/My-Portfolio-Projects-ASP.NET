@@ -1,0 +1,7 @@
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Numeric Output\bin\Debug\Numeric Output.exe.config
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Numeric Output\bin\Debug\Numeric Output.exe
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Numeric Output\bin\Debug\Numeric Output.pdb
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Numeric Output\obj\Debug\Numeric Output.csproj.AssemblyReference.cache
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Numeric Output\obj\Debug\Numeric Output.csproj.CoreCompileInputs.cache
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Numeric Output\obj\Debug\Numeric Output.exe
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Numeric Output\obj\Debug\Numeric Output.pdb

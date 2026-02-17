@@ -1,0 +1,28 @@
+C:\Users\Semeshan\Desktop\CTU\PRG521\Divide\bin\Debug\netcoreapp3.1\Divide.exe
+C:\Users\Semeshan\Desktop\CTU\PRG521\Divide\bin\Debug\netcoreapp3.1\Divide.deps.json
+C:\Users\Semeshan\Desktop\CTU\PRG521\Divide\bin\Debug\netcoreapp3.1\Divide.runtimeconfig.json
+C:\Users\Semeshan\Desktop\CTU\PRG521\Divide\bin\Debug\netcoreapp3.1\Divide.runtimeconfig.dev.json
+C:\Users\Semeshan\Desktop\CTU\PRG521\Divide\bin\Debug\netcoreapp3.1\Divide.dll
+C:\Users\Semeshan\Desktop\CTU\PRG521\Divide\bin\Debug\netcoreapp3.1\Divide.pdb
+C:\Users\Semeshan\Desktop\CTU\PRG521\Divide\obj\Debug\netcoreapp3.1\Divide.csproj.AssemblyReference.cache
+C:\Users\Semeshan\Desktop\CTU\PRG521\Divide\obj\Debug\netcoreapp3.1\Divide.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Semeshan\Desktop\CTU\PRG521\Divide\obj\Debug\netcoreapp3.1\Divide.AssemblyInfoInputs.cache
+C:\Users\Semeshan\Desktop\CTU\PRG521\Divide\obj\Debug\netcoreapp3.1\Divide.AssemblyInfo.cs
+C:\Users\Semeshan\Desktop\CTU\PRG521\Divide\obj\Debug\netcoreapp3.1\Divide.csproj.CoreCompileInputs.cache
+C:\Users\Semeshan\Desktop\CTU\PRG521\Divide\obj\Debug\netcoreapp3.1\Divide.dll
+C:\Users\Semeshan\Desktop\CTU\PRG521\Divide\obj\Debug\netcoreapp3.1\Divide.pdb
+C:\Users\Semeshan\Desktop\CTU\PRG521\Divide\obj\Debug\netcoreapp3.1\Divide.genruntimeconfig.cache
+C:\Users\Semeshan\Desktop\CTU\PRG521\Group Activities\GA2\Q1\Divide\bin\Debug\netcoreapp3.1\Divide.exe
+C:\Users\Semeshan\Desktop\CTU\PRG521\Group Activities\GA2\Q1\Divide\bin\Debug\netcoreapp3.1\Divide.deps.json
+C:\Users\Semeshan\Desktop\CTU\PRG521\Group Activities\GA2\Q1\Divide\bin\Debug\netcoreapp3.1\Divide.runtimeconfig.json
+C:\Users\Semeshan\Desktop\CTU\PRG521\Group Activities\GA2\Q1\Divide\bin\Debug\netcoreapp3.1\Divide.runtimeconfig.dev.json
+C:\Users\Semeshan\Desktop\CTU\PRG521\Group Activities\GA2\Q1\Divide\bin\Debug\netcoreapp3.1\Divide.dll
+C:\Users\Semeshan\Desktop\CTU\PRG521\Group Activities\GA2\Q1\Divide\bin\Debug\netcoreapp3.1\Divide.pdb
+C:\Users\Semeshan\Desktop\CTU\PRG521\Group Activities\GA2\Q1\Divide\obj\Debug\netcoreapp3.1\Divide.csproj.AssemblyReference.cache
+C:\Users\Semeshan\Desktop\CTU\PRG521\Group Activities\GA2\Q1\Divide\obj\Debug\netcoreapp3.1\Divide.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Semeshan\Desktop\CTU\PRG521\Group Activities\GA2\Q1\Divide\obj\Debug\netcoreapp3.1\Divide.AssemblyInfoInputs.cache
+C:\Users\Semeshan\Desktop\CTU\PRG521\Group Activities\GA2\Q1\Divide\obj\Debug\netcoreapp3.1\Divide.AssemblyInfo.cs
+C:\Users\Semeshan\Desktop\CTU\PRG521\Group Activities\GA2\Q1\Divide\obj\Debug\netcoreapp3.1\Divide.csproj.CoreCompileInputs.cache
+C:\Users\Semeshan\Desktop\CTU\PRG521\Group Activities\GA2\Q1\Divide\obj\Debug\netcoreapp3.1\Divide.dll
+C:\Users\Semeshan\Desktop\CTU\PRG521\Group Activities\GA2\Q1\Divide\obj\Debug\netcoreapp3.1\Divide.pdb
+C:\Users\Semeshan\Desktop\CTU\PRG521\Group Activities\GA2\Q1\Divide\obj\Debug\netcoreapp3.1\Divide.genruntimeconfig.cache

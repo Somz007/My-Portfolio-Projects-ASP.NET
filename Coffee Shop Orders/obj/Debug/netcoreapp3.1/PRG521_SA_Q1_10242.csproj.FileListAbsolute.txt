@@ -1,0 +1,62 @@
+C:\Users\Semeshan\Desktop\CTU\PRG521\SA\PRG521_SA_Q1_10242\bin\Debug\netcoreapp3.1\PRG521_SA_Q1_10242.exe
+C:\Users\Semeshan\Desktop\CTU\PRG521\SA\PRG521_SA_Q1_10242\bin\Debug\netcoreapp3.1\PRG521_SA_Q1_10242.deps.json
+C:\Users\Semeshan\Desktop\CTU\PRG521\SA\PRG521_SA_Q1_10242\bin\Debug\netcoreapp3.1\PRG521_SA_Q1_10242.runtimeconfig.json
+C:\Users\Semeshan\Desktop\CTU\PRG521\SA\PRG521_SA_Q1_10242\bin\Debug\netcoreapp3.1\PRG521_SA_Q1_10242.runtimeconfig.dev.json
+C:\Users\Semeshan\Desktop\CTU\PRG521\SA\PRG521_SA_Q1_10242\bin\Debug\netcoreapp3.1\PRG521_SA_Q1_10242.dll
+C:\Users\Semeshan\Desktop\CTU\PRG521\SA\PRG521_SA_Q1_10242\bin\Debug\netcoreapp3.1\PRG521_SA_Q1_10242.pdb
+C:\Users\Semeshan\Desktop\CTU\PRG521\SA\PRG521_SA_Q1_10242\bin\Debug\netcoreapp3.1\System.Data.SqlClient.dll
+C:\Users\Semeshan\Desktop\CTU\PRG521\SA\PRG521_SA_Q1_10242\bin\Debug\netcoreapp3.1\runtimes\win-arm64\native\sni.dll
+C:\Users\Semeshan\Desktop\CTU\PRG521\SA\PRG521_SA_Q1_10242\bin\Debug\netcoreapp3.1\runtimes\win-x64\native\sni.dll
+C:\Users\Semeshan\Desktop\CTU\PRG521\SA\PRG521_SA_Q1_10242\bin\Debug\netcoreapp3.1\runtimes\win-x86\native\sni.dll
+C:\Users\Semeshan\Desktop\CTU\PRG521\SA\PRG521_SA_Q1_10242\bin\Debug\netcoreapp3.1\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\Semeshan\Desktop\CTU\PRG521\SA\PRG521_SA_Q1_10242\bin\Debug\netcoreapp3.1\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\Semeshan\Desktop\CTU\PRG521\SA\PRG521_SA_Q1_10242\obj\Debug\netcoreapp3.1\MainWindow.g.cs
+C:\Users\Semeshan\Desktop\CTU\PRG521\SA\PRG521_SA_Q1_10242\obj\Debug\netcoreapp3.1\Validation.g.cs
+C:\Users\Semeshan\Desktop\CTU\PRG521\SA\PRG521_SA_Q1_10242\obj\Debug\netcoreapp3.1\Validation2.g.cs
+C:\Users\Semeshan\Desktop\CTU\PRG521\SA\PRG521_SA_Q1_10242\obj\Debug\netcoreapp3.1\App.g.cs
+C:\Users\Semeshan\Desktop\CTU\PRG521\SA\PRG521_SA_Q1_10242\obj\Debug\netcoreapp3.1\PRG521_SA_Q1_10242_MarkupCompile.cache
+C:\Users\Semeshan\Desktop\CTU\PRG521\SA\PRG521_SA_Q1_10242\obj\Debug\netcoreapp3.1\PRG521_SA_Q1_10242_MarkupCompile.lref
+C:\Users\Semeshan\Desktop\CTU\PRG521\SA\PRG521_SA_Q1_10242\obj\Debug\netcoreapp3.1\MainWindow.baml
+C:\Users\Semeshan\Desktop\CTU\PRG521\SA\PRG521_SA_Q1_10242\obj\Debug\netcoreapp3.1\Validation.baml
+C:\Users\Semeshan\Desktop\CTU\PRG521\SA\PRG521_SA_Q1_10242\obj\Debug\netcoreapp3.1\Validation2.baml
+C:\Users\Semeshan\Desktop\CTU\PRG521\SA\PRG521_SA_Q1_10242\obj\Debug\netcoreapp3.1\PRG521_SA_Q1_10242.g.resources
+C:\Users\Semeshan\Desktop\CTU\PRG521\SA\PRG521_SA_Q1_10242\obj\Debug\netcoreapp3.1\PRG521_SA_Q1_10242.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Semeshan\Desktop\CTU\PRG521\SA\PRG521_SA_Q1_10242\obj\Debug\netcoreapp3.1\PRG521_SA_Q1_10242.AssemblyInfoInputs.cache
+C:\Users\Semeshan\Desktop\CTU\PRG521\SA\PRG521_SA_Q1_10242\obj\Debug\netcoreapp3.1\PRG521_SA_Q1_10242.AssemblyInfo.cs
+C:\Users\Semeshan\Desktop\CTU\PRG521\SA\PRG521_SA_Q1_10242\obj\Debug\netcoreapp3.1\PRG521_SA_Q1_10242.csproj.CoreCompileInputs.cache
+C:\Users\Semeshan\Desktop\CTU\PRG521\SA\PRG521_SA_Q1_10242\obj\Debug\netcoreapp3.1\PRG521_SA_Q1_10242.csproj.CopyComplete
+C:\Users\Semeshan\Desktop\CTU\PRG521\SA\PRG521_SA_Q1_10242\obj\Debug\netcoreapp3.1\PRG521_SA_Q1_10242.dll
+C:\Users\Semeshan\Desktop\CTU\PRG521\SA\PRG521_SA_Q1_10242\obj\Debug\netcoreapp3.1\PRG521_SA_Q1_10242.pdb
+C:\Users\Semeshan\Desktop\CTU\PRG521\SA\PRG521_SA_Q1_10242\obj\Debug\netcoreapp3.1\PRG521_SA_Q1_10242.genruntimeconfig.cache
+C:\Users\Semeshan\Desktop\CTU\PRG521\SA\PRG521_SA_Q1_10242\obj\Debug\netcoreapp3.1\PRG521_SA_Q1_10242.csproj.AssemblyReference.cache
+C:\Users\Semeshan\Desktop\CTU\Semester 1\PRG521\SA\PRG521_SA_Q1_10242\bin\Debug\netcoreapp3.1\PRG521_SA_Q1_10242.exe
+C:\Users\Semeshan\Desktop\CTU\Semester 1\PRG521\SA\PRG521_SA_Q1_10242\bin\Debug\netcoreapp3.1\PRG521_SA_Q1_10242.deps.json
+C:\Users\Semeshan\Desktop\CTU\Semester 1\PRG521\SA\PRG521_SA_Q1_10242\bin\Debug\netcoreapp3.1\PRG521_SA_Q1_10242.runtimeconfig.json
+C:\Users\Semeshan\Desktop\CTU\Semester 1\PRG521\SA\PRG521_SA_Q1_10242\bin\Debug\netcoreapp3.1\PRG521_SA_Q1_10242.runtimeconfig.dev.json
+C:\Users\Semeshan\Desktop\CTU\Semester 1\PRG521\SA\PRG521_SA_Q1_10242\bin\Debug\netcoreapp3.1\PRG521_SA_Q1_10242.dll
+C:\Users\Semeshan\Desktop\CTU\Semester 1\PRG521\SA\PRG521_SA_Q1_10242\bin\Debug\netcoreapp3.1\PRG521_SA_Q1_10242.pdb
+C:\Users\Semeshan\Desktop\CTU\Semester 1\PRG521\SA\PRG521_SA_Q1_10242\bin\Debug\netcoreapp3.1\System.Data.SqlClient.dll
+C:\Users\Semeshan\Desktop\CTU\Semester 1\PRG521\SA\PRG521_SA_Q1_10242\bin\Debug\netcoreapp3.1\runtimes\win-arm64\native\sni.dll
+C:\Users\Semeshan\Desktop\CTU\Semester 1\PRG521\SA\PRG521_SA_Q1_10242\bin\Debug\netcoreapp3.1\runtimes\win-x64\native\sni.dll
+C:\Users\Semeshan\Desktop\CTU\Semester 1\PRG521\SA\PRG521_SA_Q1_10242\bin\Debug\netcoreapp3.1\runtimes\win-x86\native\sni.dll
+C:\Users\Semeshan\Desktop\CTU\Semester 1\PRG521\SA\PRG521_SA_Q1_10242\bin\Debug\netcoreapp3.1\runtimes\unix\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\Semeshan\Desktop\CTU\Semester 1\PRG521\SA\PRG521_SA_Q1_10242\bin\Debug\netcoreapp3.1\runtimes\win\lib\netcoreapp2.1\System.Data.SqlClient.dll
+C:\Users\Semeshan\Desktop\CTU\Semester 1\PRG521\SA\PRG521_SA_Q1_10242\obj\Debug\netcoreapp3.1\PRG521_SA_Q1_10242.csproj.AssemblyReference.cache
+C:\Users\Semeshan\Desktop\CTU\Semester 1\PRG521\SA\PRG521_SA_Q1_10242\obj\Debug\netcoreapp3.1\MainWindow.g.cs
+C:\Users\Semeshan\Desktop\CTU\Semester 1\PRG521\SA\PRG521_SA_Q1_10242\obj\Debug\netcoreapp3.1\Validation.g.cs
+C:\Users\Semeshan\Desktop\CTU\Semester 1\PRG521\SA\PRG521_SA_Q1_10242\obj\Debug\netcoreapp3.1\Validation2.g.cs
+C:\Users\Semeshan\Desktop\CTU\Semester 1\PRG521\SA\PRG521_SA_Q1_10242\obj\Debug\netcoreapp3.1\App.g.cs
+C:\Users\Semeshan\Desktop\CTU\Semester 1\PRG521\SA\PRG521_SA_Q1_10242\obj\Debug\netcoreapp3.1\PRG521_SA_Q1_10242_MarkupCompile.cache
+C:\Users\Semeshan\Desktop\CTU\Semester 1\PRG521\SA\PRG521_SA_Q1_10242\obj\Debug\netcoreapp3.1\PRG521_SA_Q1_10242_MarkupCompile.lref
+C:\Users\Semeshan\Desktop\CTU\Semester 1\PRG521\SA\PRG521_SA_Q1_10242\obj\Debug\netcoreapp3.1\MainWindow.baml
+C:\Users\Semeshan\Desktop\CTU\Semester 1\PRG521\SA\PRG521_SA_Q1_10242\obj\Debug\netcoreapp3.1\Validation.baml
+C:\Users\Semeshan\Desktop\CTU\Semester 1\PRG521\SA\PRG521_SA_Q1_10242\obj\Debug\netcoreapp3.1\Validation2.baml
+C:\Users\Semeshan\Desktop\CTU\Semester 1\PRG521\SA\PRG521_SA_Q1_10242\obj\Debug\netcoreapp3.1\PRG521_SA_Q1_10242.g.resources
+C:\Users\Semeshan\Desktop\CTU\Semester 1\PRG521\SA\PRG521_SA_Q1_10242\obj\Debug\netcoreapp3.1\PRG521_SA_Q1_10242.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Semeshan\Desktop\CTU\Semester 1\PRG521\SA\PRG521_SA_Q1_10242\obj\Debug\netcoreapp3.1\PRG521_SA_Q1_10242.AssemblyInfoInputs.cache
+C:\Users\Semeshan\Desktop\CTU\Semester 1\PRG521\SA\PRG521_SA_Q1_10242\obj\Debug\netcoreapp3.1\PRG521_SA_Q1_10242.AssemblyInfo.cs
+C:\Users\Semeshan\Desktop\CTU\Semester 1\PRG521\SA\PRG521_SA_Q1_10242\obj\Debug\netcoreapp3.1\PRG521_SA_Q1_10242.csproj.CoreCompileInputs.cache
+C:\Users\Semeshan\Desktop\CTU\Semester 1\PRG521\SA\PRG521_SA_Q1_10242\obj\Debug\netcoreapp3.1\PRG521_SA_Q1_10242.csproj.CopyComplete
+C:\Users\Semeshan\Desktop\CTU\Semester 1\PRG521\SA\PRG521_SA_Q1_10242\obj\Debug\netcoreapp3.1\PRG521_SA_Q1_10242.dll
+C:\Users\Semeshan\Desktop\CTU\Semester 1\PRG521\SA\PRG521_SA_Q1_10242\obj\Debug\netcoreapp3.1\PRG521_SA_Q1_10242.pdb
+C:\Users\Semeshan\Desktop\CTU\Semester 1\PRG521\SA\PRG521_SA_Q1_10242\obj\Debug\netcoreapp3.1\PRG521_SA_Q1_10242.genruntimeconfig.cache

@@ -1,0 +1,6 @@
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Using Preformatted Text\bin\Debug\Using Preformatted Text.exe.config
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Using Preformatted Text\bin\Debug\Using Preformatted Text.exe
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Using Preformatted Text\bin\Debug\Using Preformatted Text.pdb
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Using Preformatted Text\obj\Debug\Using Preformatted Text.csproj.CoreCompileInputs.cache
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Using Preformatted Text\obj\Debug\Using Preformatted Text.exe
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Using Preformatted Text\obj\Debug\Using Preformatted Text.pdb

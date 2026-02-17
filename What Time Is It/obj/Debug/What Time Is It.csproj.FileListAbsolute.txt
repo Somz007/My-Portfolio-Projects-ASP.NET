@@ -1,0 +1,6 @@
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\What Time Is It\bin\Debug\What Time Is It.exe.config
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\What Time Is It\bin\Debug\What Time Is It.exe
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\What Time Is It\bin\Debug\What Time Is It.pdb
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\What Time Is It\obj\Debug\What Time Is It.csproj.CoreCompileInputs.cache
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\What Time Is It\obj\Debug\What Time Is It.exe
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\What Time Is It\obj\Debug\What Time Is It.pdb

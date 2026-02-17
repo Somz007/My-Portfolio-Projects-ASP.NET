@@ -1,0 +1,49 @@
+﻿<Window x:Class="CoffeeShop.Login2"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        xmlns:d="http://schemas.microsoft.com/expression/blend/2008"
+        xmlns:mc="http://schemas.openxmlformats.org/markup-compatibility/2006"
+        xmlns:local="clr-namespace:CoffeeShop"
+        mc:Ignorable="d"
+       Title="VALIDATION" Height="600" Width="1100" WindowState="Normal" WindowStartupLocation="CenterScreen" Background="White">
+
+    <StackPanel Orientation="Vertical" Background="White" Margin="2" VerticalAlignment="Stretch" HorizontalAlignment="Stretch" >
+        <Border CornerRadius="0" BorderBrush="Red" Background="White" Width="800" RenderTransformOrigin="0.504,0.498" Height="450">
+            <StackPanel Orientation="Vertical">
+
+                <Grid Margin="2" >
+                    <Grid.ColumnDefinitions>
+                        <ColumnDefinition Width="110"/>
+                        <ColumnDefinition Width="200"/>
+                    </Grid.ColumnDefinitions>
+                    <Grid.RowDefinitions>
+                        <RowDefinition />
+                        <RowDefinition/>
+                        <RowDefinition/>
+                    </Grid.RowDefinitions>
+                    <Label Grid.Row="2" Grid.Column="1" Margin="1,148,89,-174" Content="User Name : " VerticalContentAlignment="Center"
+HorizontalContentAlignment="Right"/>
+                    <TextBox Grid.Row="2" Grid.Column="1" x:Name="txtUserId" Margin="115,151,-311,-172" VerticalContentAlignment="Center"
+HorizontalContentAlignment="Left" RenderTransformOrigin="0.5,0.5">
+                        <TextBox.RenderTransform>
+                            <TransformGroup>
+                                <ScaleTransform/>
+                                <SkewTransform AngleX="0"/>
+                                <RotateTransform/>
+                                <TranslateTransform X="0"/>
+                            </TransformGroup>
+                        </TextBox.RenderTransform>
+                    </TextBox>
+
+                    <Label Grid.Row="2" Grid.Column="0" Margin="107,182,93,-208" Content="Password : " VerticalContentAlignment="Center" HorizontalContentAlignment="Right" Grid.ColumnSpan="2"/>
+                    <PasswordBox Grid.Row="2" Grid.Column="1" x:Name="txtPassword" Margin="115,189,-311,-207" VerticalContentAlignment="Center" HorizontalContentAlignment="Left"/>
+
+                    <StackPanel Orientation="Horizontal" RenderTransformOrigin="0.765,1.669" Margin="116,214,-63,-258" Grid.Row="2" Grid.Column="1" >
+                        <Button Content="Confirm" x:Name="btnLogin" Width="145" Height="24" Background="#FFDBDFD8" Foreground="Black" BorderBrush="#FFF3E8E8" Click="btnLogin_Click_2"/>
+                    </StackPanel>
+                    <Button Background="White" Foreground="Black" BorderBrush="#FF737171" Grid.Column="1" Margin="266,272,-229,-289" Grid.Row="2" Content="CLICK HERE TO REGISTER"/>
+                </Grid>
+            </StackPanel>
+        </Border>
+    </StackPanel>
+</Window>

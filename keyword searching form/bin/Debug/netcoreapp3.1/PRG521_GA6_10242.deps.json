@@ -1,0 +1,23 @@
+{
+  "runtimeTarget": {
+    "name": ".NETCoreApp,Version=v3.1",
+    "signature": ""
+  },
+  "compilationOptions": {},
+  "targets": {
+    ".NETCoreApp,Version=v3.1": {
+      "PRG521_GA6_10242/1.0.0": {
+        "runtime": {
+          "PRG521_GA6_10242.dll": {}
+        }
+      }
+    }
+  },
+  "libraries": {
+    "PRG521_GA6_10242/1.0.0": {
+      "type": "project",
+      "serviceable": false,
+      "sha512": ""
+    }
+  }
+}

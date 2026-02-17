@@ -1,0 +1,14 @@
+C:\Users\Semeshan\Desktop\Simple For Loop\bin\Debug\netcoreapp3.1\Simple For Loop.exe
+C:\Users\Semeshan\Desktop\Simple For Loop\bin\Debug\netcoreapp3.1\Simple For Loop.deps.json
+C:\Users\Semeshan\Desktop\Simple For Loop\bin\Debug\netcoreapp3.1\Simple For Loop.runtimeconfig.json
+C:\Users\Semeshan\Desktop\Simple For Loop\bin\Debug\netcoreapp3.1\Simple For Loop.runtimeconfig.dev.json
+C:\Users\Semeshan\Desktop\Simple For Loop\bin\Debug\netcoreapp3.1\Simple For Loop.dll
+C:\Users\Semeshan\Desktop\Simple For Loop\bin\Debug\netcoreapp3.1\Simple For Loop.pdb
+C:\Users\Semeshan\Desktop\Simple For Loop\obj\Debug\netcoreapp3.1\Simple For Loop.csproj.AssemblyReference.cache
+C:\Users\Semeshan\Desktop\Simple For Loop\obj\Debug\netcoreapp3.1\Simple For Loop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Semeshan\Desktop\Simple For Loop\obj\Debug\netcoreapp3.1\Simple For Loop.AssemblyInfoInputs.cache
+C:\Users\Semeshan\Desktop\Simple For Loop\obj\Debug\netcoreapp3.1\Simple For Loop.AssemblyInfo.cs
+C:\Users\Semeshan\Desktop\Simple For Loop\obj\Debug\netcoreapp3.1\Simple For Loop.csproj.CoreCompileInputs.cache
+C:\Users\Semeshan\Desktop\Simple For Loop\obj\Debug\netcoreapp3.1\Simple For Loop.dll
+C:\Users\Semeshan\Desktop\Simple For Loop\obj\Debug\netcoreapp3.1\Simple For Loop.pdb
+C:\Users\Semeshan\Desktop\Simple For Loop\obj\Debug\netcoreapp3.1\Simple For Loop.genruntimeconfig.cache

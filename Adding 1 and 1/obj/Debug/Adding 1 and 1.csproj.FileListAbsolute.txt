@@ -1,0 +1,6 @@
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Adding 1 and 1\bin\Debug\Adding 1 and 1.exe.config
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Adding 1 and 1\bin\Debug\Adding 1 and 1.exe
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Adding 1 and 1\bin\Debug\Adding 1 and 1.pdb
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Adding 1 and 1\obj\Debug\Adding 1 and 1.csproj.CoreCompileInputs.cache
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Adding 1 and 1\obj\Debug\Adding 1 and 1.exe
+C:\Users\Semeshan\Desktop\CTU\PRG521\Practicing C#\Adding 1 and 1\obj\Debug\Adding 1 and 1.pdb

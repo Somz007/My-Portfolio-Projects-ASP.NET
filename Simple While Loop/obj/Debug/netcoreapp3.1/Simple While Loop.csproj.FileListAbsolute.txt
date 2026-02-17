@@ -1,0 +1,14 @@
+C:\Users\Semeshan\Desktop\Simple While Loop\bin\Debug\netcoreapp3.1\Simple While Loop.exe
+C:\Users\Semeshan\Desktop\Simple While Loop\bin\Debug\netcoreapp3.1\Simple While Loop.deps.json
+C:\Users\Semeshan\Desktop\Simple While Loop\bin\Debug\netcoreapp3.1\Simple While Loop.runtimeconfig.json
+C:\Users\Semeshan\Desktop\Simple While Loop\bin\Debug\netcoreapp3.1\Simple While Loop.runtimeconfig.dev.json
+C:\Users\Semeshan\Desktop\Simple While Loop\bin\Debug\netcoreapp3.1\Simple While Loop.dll
+C:\Users\Semeshan\Desktop\Simple While Loop\bin\Debug\netcoreapp3.1\Simple While Loop.pdb
+C:\Users\Semeshan\Desktop\Simple While Loop\obj\Debug\netcoreapp3.1\Simple While Loop.csproj.AssemblyReference.cache
+C:\Users\Semeshan\Desktop\Simple While Loop\obj\Debug\netcoreapp3.1\Simple While Loop.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Semeshan\Desktop\Simple While Loop\obj\Debug\netcoreapp3.1\Simple While Loop.AssemblyInfoInputs.cache
+C:\Users\Semeshan\Desktop\Simple While Loop\obj\Debug\netcoreapp3.1\Simple While Loop.AssemblyInfo.cs
+C:\Users\Semeshan\Desktop\Simple While Loop\obj\Debug\netcoreapp3.1\Simple While Loop.csproj.CoreCompileInputs.cache
+C:\Users\Semeshan\Desktop\Simple While Loop\obj\Debug\netcoreapp3.1\Simple While Loop.dll
+C:\Users\Semeshan\Desktop\Simple While Loop\obj\Debug\netcoreapp3.1\Simple While Loop.pdb
+C:\Users\Semeshan\Desktop\Simple While Loop\obj\Debug\netcoreapp3.1\Simple While Loop.genruntimeconfig.cache

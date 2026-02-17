@@ -1,0 +1,14 @@
+C:\Users\Semeshan\Desktop\Practical3\bin\Debug\netcoreapp3.1\Practical3.exe
+C:\Users\Semeshan\Desktop\Practical3\bin\Debug\netcoreapp3.1\Practical3.deps.json
+C:\Users\Semeshan\Desktop\Practical3\bin\Debug\netcoreapp3.1\Practical3.runtimeconfig.json
+C:\Users\Semeshan\Desktop\Practical3\bin\Debug\netcoreapp3.1\Practical3.runtimeconfig.dev.json
+C:\Users\Semeshan\Desktop\Practical3\bin\Debug\netcoreapp3.1\Practical3.dll
+C:\Users\Semeshan\Desktop\Practical3\bin\Debug\netcoreapp3.1\Practical3.pdb
+C:\Users\Semeshan\Desktop\Practical3\obj\Debug\netcoreapp3.1\Practical3.csproj.AssemblyReference.cache
+C:\Users\Semeshan\Desktop\Practical3\obj\Debug\netcoreapp3.1\Practical3.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Semeshan\Desktop\Practical3\obj\Debug\netcoreapp3.1\Practical3.AssemblyInfoInputs.cache
+C:\Users\Semeshan\Desktop\Practical3\obj\Debug\netcoreapp3.1\Practical3.AssemblyInfo.cs
+C:\Users\Semeshan\Desktop\Practical3\obj\Debug\netcoreapp3.1\Practical3.csproj.CoreCompileInputs.cache
+C:\Users\Semeshan\Desktop\Practical3\obj\Debug\netcoreapp3.1\Practical3.dll
+C:\Users\Semeshan\Desktop\Practical3\obj\Debug\netcoreapp3.1\Practical3.pdb
+C:\Users\Semeshan\Desktop\Practical3\obj\Debug\netcoreapp3.1\Practical3.genruntimeconfig.cache

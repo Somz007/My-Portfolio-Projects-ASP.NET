@@ -1,0 +1,13 @@
+C:\Users\Semeshan\Desktop\CTU\PRG521\Group Activities\GA4\10242 Pillay Semeshan PRG521 GA4\Q2\ConsoleAppException\bin\Debug\netcoreapp3.1\ConsoleAppException.exe
+C:\Users\Semeshan\Desktop\CTU\PRG521\Group Activities\GA4\10242 Pillay Semeshan PRG521 GA4\Q2\ConsoleAppException\bin\Debug\netcoreapp3.1\ConsoleAppException.deps.json
+C:\Users\Semeshan\Desktop\CTU\PRG521\Group Activities\GA4\10242 Pillay Semeshan PRG521 GA4\Q2\ConsoleAppException\bin\Debug\netcoreapp3.1\ConsoleAppException.runtimeconfig.json
+C:\Users\Semeshan\Desktop\CTU\PRG521\Group Activities\GA4\10242 Pillay Semeshan PRG521 GA4\Q2\ConsoleAppException\bin\Debug\netcoreapp3.1\ConsoleAppException.runtimeconfig.dev.json
+C:\Users\Semeshan\Desktop\CTU\PRG521\Group Activities\GA4\10242 Pillay Semeshan PRG521 GA4\Q2\ConsoleAppException\bin\Debug\netcoreapp3.1\ConsoleAppException.dll
+C:\Users\Semeshan\Desktop\CTU\PRG521\Group Activities\GA4\10242 Pillay Semeshan PRG521 GA4\Q2\ConsoleAppException\bin\Debug\netcoreapp3.1\ConsoleAppException.pdb
+C:\Users\Semeshan\Desktop\CTU\PRG521\Group Activities\GA4\10242 Pillay Semeshan PRG521 GA4\Q2\ConsoleAppException\obj\Debug\netcoreapp3.1\ConsoleAppException.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Semeshan\Desktop\CTU\PRG521\Group Activities\GA4\10242 Pillay Semeshan PRG521 GA4\Q2\ConsoleAppException\obj\Debug\netcoreapp3.1\ConsoleAppException.AssemblyInfoInputs.cache
+C:\Users\Semeshan\Desktop\CTU\PRG521\Group Activities\GA4\10242 Pillay Semeshan PRG521 GA4\Q2\ConsoleAppException\obj\Debug\netcoreapp3.1\ConsoleAppException.AssemblyInfo.cs
+C:\Users\Semeshan\Desktop\CTU\PRG521\Group Activities\GA4\10242 Pillay Semeshan PRG521 GA4\Q2\ConsoleAppException\obj\Debug\netcoreapp3.1\ConsoleAppException.csproj.CoreCompileInputs.cache
+C:\Users\Semeshan\Desktop\CTU\PRG521\Group Activities\GA4\10242 Pillay Semeshan PRG521 GA4\Q2\ConsoleAppException\obj\Debug\netcoreapp3.1\ConsoleAppException.dll
+C:\Users\Semeshan\Desktop\CTU\PRG521\Group Activities\GA4\10242 Pillay Semeshan PRG521 GA4\Q2\ConsoleAppException\obj\Debug\netcoreapp3.1\ConsoleAppException.pdb
+C:\Users\Semeshan\Desktop\CTU\PRG521\Group Activities\GA4\10242 Pillay Semeshan PRG521 GA4\Q2\ConsoleAppException\obj\Debug\netcoreapp3.1\ConsoleAppException.genruntimeconfig.cache

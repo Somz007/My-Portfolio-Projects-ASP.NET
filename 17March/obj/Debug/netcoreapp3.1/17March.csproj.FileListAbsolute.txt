@@ -1,0 +1,14 @@
+C:\Users\Semeshan\Desktop\CTU\Practicals\C#\17March\obj\Debug\netcoreapp3.1\17March.csproj.AssemblyReference.cache
+C:\Users\Semeshan\Desktop\CTU\Practicals\C#\17March\obj\Debug\netcoreapp3.1\17March.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\Semeshan\Desktop\CTU\Practicals\C#\17March\obj\Debug\netcoreapp3.1\17March.AssemblyInfoInputs.cache
+C:\Users\Semeshan\Desktop\CTU\Practicals\C#\17March\obj\Debug\netcoreapp3.1\17March.AssemblyInfo.cs
+C:\Users\Semeshan\Desktop\CTU\Practicals\C#\17March\obj\Debug\netcoreapp3.1\17March.csproj.CoreCompileInputs.cache
+C:\Users\Semeshan\Desktop\CTU\Practicals\C#\17March\bin\Debug\netcoreapp3.1\17March.exe
+C:\Users\Semeshan\Desktop\CTU\Practicals\C#\17March\bin\Debug\netcoreapp3.1\17March.deps.json
+C:\Users\Semeshan\Desktop\CTU\Practicals\C#\17March\bin\Debug\netcoreapp3.1\17March.runtimeconfig.json
+C:\Users\Semeshan\Desktop\CTU\Practicals\C#\17March\bin\Debug\netcoreapp3.1\17March.runtimeconfig.dev.json
+C:\Users\Semeshan\Desktop\CTU\Practicals\C#\17March\bin\Debug\netcoreapp3.1\17March.dll
+C:\Users\Semeshan\Desktop\CTU\Practicals\C#\17March\bin\Debug\netcoreapp3.1\17March.pdb
+C:\Users\Semeshan\Desktop\CTU\Practicals\C#\17March\obj\Debug\netcoreapp3.1\17March.dll
+C:\Users\Semeshan\Desktop\CTU\Practicals\C#\17March\obj\Debug\netcoreapp3.1\17March.pdb
+C:\Users\Semeshan\Desktop\CTU\Practicals\C#\17March\obj\Debug\netcoreapp3.1\17March.genruntimeconfig.cache
